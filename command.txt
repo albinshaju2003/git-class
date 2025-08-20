@@ -18,5 +18,8 @@ command for adding all untracked files to staging area
 
 command for adding all staged files to loacl repository
     >git commit -m "commit message"
-    
-            
+
+command for adding remote repository   
+    >git remote add name remote_path
+
+command for listing      
